@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Albert Mandau — Konsultan Pajak Berpengalaman 10+ Tahun | Konsultasi Terpercaya</title>
+<meta name="description" content="Konsultan pajak berpengalaman 10+ tahun, ratusan kasus & pendampingan sidang ditangani. SPT, PPN, perencanaan pajak, pemeriksaan & sengketa. Konsultasi awal GRATIS." />
+
+<meta property="og:title" content="Albert Mandau — Konsultan Pajak Terpercaya" />
+<meta property="og:description" content="10+ tahun pengalaman, ratusan kasus & sidang pajak ditangani. Konsultasi awal gratis." />
+<meta property="og:type" content="website" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+
+<style>
+  :root{
+    --navy:#091d35;
+    --navy-2:#0d2747;
+    --navy-3:#143258;
+    --ink:#10192b;
+    --slate:#43536b;
+    --muted:#6b7a92;
+    --gold:#bf9b30;
+    --gold-2:#d8b85a;
+    --gold-soft:#e6cf83;
+    --gold-line:#caa94a;
+    --emerald:#0f8f68;
+    --paper:#f6f4ee;
+    --cream:#fbfaf6;
+    --white:#ffffff;
+    --line:#e8e3d6;
+    --line-2:#efeadd;
+    --radius:20px;
+    --shadow-sm:0 1px 2px rgba(9,29,53,.05), 0 2px 6px rgba(9,29,53,.06);
+    --shadow:0 14px 40px -16px rgba(9,29,53,.28);
+    --shadow-lg:0 40px 80px -28px rgba(9,29,53,.4);
+    --max:1160px;
+    --ease:cubic-bezier(.2,.7,.2,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    font-family:'Plus Jakarta Sans',system-ui,-apple-system,sans-serif;
+    color:var(--ink);background:var(--paper);line-height:1.62;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  h1,h2,h3,h4{line-height:1.14;letter-spacing:-.02em;font-weight:800}
+  .serif{font-family:'Fraunces',serif;font-weight:600;letter-spacing:-.005em}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 clamp(32px,7vw,48px)}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:9px;
+    font-size:.74rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-line);
+  }
+  .eyebrow::before{content:"";width:24px;height:1.5px;background:var(--gold-line)}
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:10px;
+    font-weight:700;font-size:1rem;border:none;cursor:pointer;
+    padding:16px 30px;border-radius:999px;transition:.3s var(--ease);white-space:nowrap;line-height:1;
+  }
+  .btn-wa{background:#1faf5b;color:#fff;box-shadow:0 14px 30px -10px rgba(31,175,91,.65)}
+  .btn-wa:hover{background:#178c49;transform:translateY(-2px)}
+  .btn-gold{background:linear-gradient(135deg,#f3e3a6 0%,#dcbb63 48%,#bf9b30 100%);color:#3a2e06;box-shadow:0 14px 30px -12px rgba(191,155,48,.65)}
+  .btn-gold:hover{transform:translateY(-2px)}
+  .btn-ghost{background:transparent;border:1.5px solid rgba(255,255,255,.3);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.6)}
+  .btn-outline{background:#fff;border:1.5px solid var(--line);color:var(--navy)}
+  .btn-outline:hover{border-color:var(--navy);transform:translateY(-2px)}
+
+  /* ---------- Nav ---------- */
+  header.nav{position:sticky;top:0;z-index:90;background:rgba(246,244,238,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.06rem;color:var(--navy)}
+  .brand .mark{
+    width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+    background:linear-gradient(140deg,var(--navy),var(--navy-3));color:var(--gold-soft);
+    font-family:'Fraunces',serif;font-size:1.2rem;font-weight:600;box-shadow:var(--shadow-sm);
+    border:1px solid rgba(202,169,74,.3);
+  }
+  .brand small{display:block;font-size:.68rem;font-weight:600;color:var(--muted);letter-spacing:.06em;margin-top:1px}
+  .nav-links{display:flex;align-items:center;gap:28px}
+  .nav-links a{font-weight:600;font-size:.93rem;color:var(--slate);transition:.2s;position:relative}
+  .nav-links a:hover{color:var(--navy)}
+  .nav-cta{display:flex;align-items:center;gap:12px}
+  .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:11px;width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center}
+  .menu-btn svg{stroke:var(--navy)}
+  /* mobile drawer */
+  .drawer{position:fixed;inset:0;z-index:95;background:rgba(9,29,53,.5);opacity:0;pointer-events:none;transition:.3s}
+  .drawer.open{opacity:1;pointer-events:auto}
+  .drawer-panel{position:absolute;right:0;top:0;height:100%;width:min(82vw,340px);background:var(--cream);transform:translateX(100%);transition:.35s var(--ease);padding:26px 24px;display:flex;flex-direction:column;gap:6px}
+  .drawer.open .drawer-panel{transform:none}
+  .drawer-panel a{padding:15px 6px;font-weight:600;color:var(--navy);border-bottom:1px solid var(--line);font-size:1.05rem}
+  .drawer-panel .btn{margin-top:18px}
+  .drawer-close{align-self:flex-end;background:none;border:none;font-size:1.8rem;color:var(--navy);cursor:pointer;line-height:1;margin-bottom:6px}
+
+  @media(max-width:920px){
+    .nav-links{display:none}
+    .menu-btn{display:flex}
+    .nav-cta .btn-wa{display:none}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;background:linear-gradient(165deg,#06172c 0%,#0a2240 46%,#0d2c52 100%);color:#fff;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(1100px 660px at 86% -14%,rgba(220,184,90,.30),transparent 60%),
+    radial-gradient(840px 640px at -8% 118%,rgba(16,170,122,.22),transparent 58%),
+    radial-gradient(760px 720px at 52% 132%,rgba(46,96,170,.26),transparent 60%);}
+  .hero::after{content:"";position:absolute;inset:0;opacity:.05;background-image:linear-gradient(rgba(255,255,255,.6) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.6) 1px,transparent 1px);background-size:46px 46px;mask-image:radial-gradient(circle at 70% 30%,#000,transparent 70%)}
+  .hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;padding-top:74px;padding-bottom:86px}
+  .hero h1{font-size:clamp(2.35rem,4.7vw,3.7rem);color:#fff;letter-spacing:-.03em}
+  .hero h1 .accent{color:var(--gold-soft);font-family:'Fraunces',serif;font-weight:600;font-style:italic}
+  .hero p.lead{font-size:1.16rem;color:#c9d4e6;margin:22px 0 30px;max-width:560px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:13px;margin-bottom:32px}
+  .hero-trust{display:grid;grid-template-columns:repeat(4,auto);gap:30px;padding-top:28px;border-top:1px solid rgba(255,255,255,.13)}
+  .hero-trust .t b{font-size:1.75rem;color:#fff;font-family:'Fraunces',serif;font-weight:600;line-height:1;display:block}
+  .hero-trust .t span{font-size:.78rem;color:#94a6c2;margin-top:7px;display:block}
+
+  .hero-card{background:linear-gradient(180deg,#fff,#fbfaf4);border-radius:26px;padding:16px;color:var(--ink);box-shadow:var(--shadow-lg);position:relative;border:1px solid rgba(202,169,74,.32)}
+  .hero-card::before{content:"";position:absolute;inset:0;border-radius:26px;padding:1px;background:linear-gradient(160deg,rgba(230,207,131,.6),transparent 40%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+  .hero-portrait{height:360px;border-radius:18px;overflow:hidden;position:relative;background:linear-gradient(160deg,#13294a,#0a1d36);display:grid;place-items:center}
+  .hero-portrait img{width:100%;height:100%;object-fit:cover}
+  .hero-portrait .ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:#9fb3d2;padding:24px}
+  .hero-portrait .ph .ico{font-size:2.6rem;margin-bottom:8px}
+  .hero-portrait .ph b{color:#dbe5f3;font-size:1.02rem}
+  .hero-portrait .ph small{display:block;font-size:.72rem;opacity:.8;margin-top:8px;max-width:210px}
+  /* badge floating over photo */
+  .float-chip{position:absolute;left:14px;bottom:14px;z-index:2;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-radius:14px;padding:10px 14px;box-shadow:0 12px 28px -12px rgba(9,29,53,.5);display:flex;align-items:center;gap:11px;border:1px solid rgba(255,255,255,.7)}
+  .float-chip .ring{width:36px;height:36px;border-radius:50%;background:rgba(191,155,48,.16);display:grid;place-items:center;color:var(--gold-line);font-size:1.05rem}
+  .float-chip b{display:block;font-size:.9rem;color:var(--navy);line-height:1.1}
+  .float-chip span{font-size:.71rem;color:var(--muted)}
+  /* meta row */
+  .hero-card .meta{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 10px 6px}
+  .hero-card .meta .who b{font-size:1.14rem;color:var(--navy);display:block;line-height:1.2}
+  .hero-card .meta .who span{font-size:.82rem;color:var(--muted)}
+  .badge-verif{display:inline-flex;align-items:center;gap:6px;font-size:.74rem;font-weight:700;background:rgba(15,143,104,.12);color:var(--emerald);padding:7px 12px;border-radius:999px;white-space:nowrap}
+  /* rating + creds strip inside card */
+  .hero-card .creds{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:8px 6px 4px;padding:13px 14px;border-radius:14px;background:linear-gradient(140deg,#f4f6fb,#fbfaf4);border:1px solid var(--line)}
+  .hero-card .creds .rate b{font-family:'Fraunces',serif;font-size:1.15rem;color:var(--navy);line-height:1}
+  .hero-card .creds .stars{color:var(--gold);font-size:.82rem;letter-spacing:1px;margin-top:2px;display:block}
+  .hero-card .creds .div{width:1px;align-self:stretch;background:var(--line)}
+  .hero-card .creds .cred{text-align:center}
+  .hero-card .creds .cred b{display:block;font-family:'Fraunces',serif;font-size:1.15rem;color:var(--navy);line-height:1}
+  .hero-card .creds .cred span{font-size:.68rem;color:var(--muted);display:block;margin-top:3px}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+  /* social proof row (left side) */
+  .hero-proof{display:flex;align-items:center;gap:14px;margin:0 0 30px}
+  .avstack{display:flex}
+  .avstack span{width:38px;height:38px;border-radius:50%;border:2px solid var(--navy);margin-left:-11px;display:grid;place-items:center;font-size:.78rem;font-weight:800;color:#fff;background:linear-gradient(140deg,#2b4a78,#16396a)}
+  .avstack span:first-child{margin-left:0}
+  .hero-proof .txt{font-size:.86rem;color:#c2cfe2}
+  .hero-proof .txt b{color:#fff}
+  .hero-proof .txt .stars{color:var(--gold-soft);letter-spacing:1px}
+
+  @media(max-width:920px){
+    .hero-grid{grid-template-columns:1fr;gap:30px;padding-top:44px;padding-bottom:52px}
+    .hero-trust{grid-template-columns:1fr 1fr;gap:20px}
+    .hero-portrait{height:320px}
+  }
+
+  /* ---------- Trust strip ---------- */
+  .strip{background:var(--navy-2);color:#c6d2e4;padding:16px 0;border-top:1px solid rgba(255,255,255,.06)}
+  .strip .wrap{display:flex;align-items:center;justify-content:center;gap:14px 34px;flex-wrap:wrap;font-size:.84rem;font-weight:600}
+  .strip span{display:inline-flex;align-items:center;gap:9px}
+  .strip svg{flex-shrink:0}
+
+  /* ---------- Section base ---------- */
+  section{padding:84px 0}
+  .sec-head{max-width:660px;margin:0 auto 50px;text-align:center}
+  .sec-head .eyebrow{justify-content:center}
+  .sec-head h2{font-size:clamp(1.95rem,3.4vw,2.7rem);color:var(--navy);margin:15px 0 14px;letter-spacing:-.03em}
+  .sec-head p{color:var(--slate);font-size:1.07rem}
+
+  /* ---------- Pain ---------- */
+  .pain{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .pain-card{display:flex;gap:14px;align-items:flex-start;background:var(--cream);border:1px solid var(--line);border-radius:15px;padding:20px 18px;transition:.28s var(--ease)}
+  .pain-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--gold-line)}
+  .pain-card .ic{flex-shrink:0;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.4rem;background:#fff;border:1px solid var(--line)}
+  .pain-card h3{font-size:1.02rem;color:var(--navy);margin-bottom:4px}
+  .pain-card p{font-size:.9rem;color:var(--slate);line-height:1.5}
+  .pain-note{text-align:center;margin-top:36px;font-size:1.06rem;color:var(--navy);font-weight:600}
+  .pain-note .hl{color:var(--emerald)}
+
+  /* ---------- Services ---------- */
+  .services{background:var(--paper)}
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .svc{display:flex;gap:15px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 20px;transition:.3s var(--ease);position:relative;overflow:hidden}
+  .svc::after{content:"";position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(180deg,var(--gold),var(--emerald));transition:.35s var(--ease)}
+  .svc:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:transparent}
+  .svc:hover::after{width:4px}
+  .svc .icon{flex-shrink:0;width:50px;height:50px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(150deg,#eef2f8,#fff);border:1px solid var(--line);color:var(--navy);transition:.3s var(--ease)}
+  .svc:hover .icon{background:linear-gradient(150deg,var(--navy),var(--navy-3));color:var(--gold-soft);border-color:transparent}
+  .svc h3{font-size:1.06rem;color:var(--navy);margin-bottom:5px}
+  .svc p{font-size:.9rem;color:var(--slate);line-height:1.5}
+
+  /* ---------- PROOF: Galeri Sidang ---------- */
+  .proof{background:linear-gradient(160deg,#06172c 0%,#0a2240 55%,#0d2c52 100%);color:#fff;position:relative;overflow:hidden}
+  .proof::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(760px 480px at 100% 0,rgba(220,184,90,.18),transparent 60%),
+    radial-gradient(680px 520px at 0% 110%,rgba(46,96,170,.20),transparent 60%)}
+  .proof .sec-head h2{color:#fff}
+  .proof .sec-head p{color:#b9c6da}
+  /* carousel */
+  .carousel{position:relative}
+  .track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:4px 2px 6px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .track::-webkit-scrollbar{display:none}
+  .slide{flex:0 0 auto;width:min(400px,84%);aspect-ratio:4/3;scroll-snap-align:center;position:relative;border-radius:18px;overflow:hidden;background:linear-gradient(155deg,#11294a,#0b2138);border:1px solid rgba(255,255,255,.1);cursor:pointer;transition:.35s var(--ease)}
+  .slide img{width:100%;height:100%;object-fit:cover;transition:.6s var(--ease)}
+  .slide:hover img{transform:scale(1.05)}
+  .slide .ph{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:#8ba0bf;padding:18px}
+  .slide .ph .ico{font-size:2.1rem;margin-bottom:8px}
+  .slide .ph b{color:#cdd9ec;font-size:.95rem}
+  .slide .ph small{font-size:.72rem;display:block;margin-top:5px;opacity:.75}
+  .slide .cap{position:absolute;left:0;right:0;bottom:0;padding:48px 18px 16px;background:linear-gradient(transparent,rgba(5,16,30,.94));font-size:.92rem;font-weight:600;color:#eef3fa;z-index:2}
+  .slide .tag{position:absolute;top:14px;left:14px;z-index:2;background:rgba(191,155,48,.95);color:#2a2106;font-size:.66rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:6px 11px;border-radius:999px}
+  .slide .zoom{position:absolute;top:13px;right:13px;z-index:2;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.2);backdrop-filter:blur(4px);display:grid;place-items:center;color:#fff;opacity:0;transition:.25s}
+  .slide:hover .zoom{opacity:1}
+  /* arrows */
+  .car-btn{position:absolute;top:42%;transform:translateY(-50%);width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.96);border:none;display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow);z-index:5;color:var(--navy);transition:.2s}
+  .car-btn:hover:not(:disabled){background:#fff;transform:translateY(-50%) scale(1.08)}
+  .car-btn:disabled{opacity:.25;cursor:default}
+  .car-prev{left:-12px}.car-next{right:-12px}
+  /* progress */
+  .car-foot{display:flex;align-items:center;justify-content:center;margin-top:24px}
+  .car-progress{height:4px;width:min(220px,60%);background:rgba(255,255,255,.14);border-radius:4px;overflow:hidden}
+  .car-progress i{display:block;height:100%;width:30%;background:linear-gradient(90deg,var(--gold),var(--gold-soft));border-radius:4px;transition:.12s}
+  .proof-note{text-align:center;margin-top:16px;font-size:.9rem;color:#90a2bd}
+  @media(max-width:920px){.car-btn{display:none}.slide{width:86%}}
+
+  /* ---------- WA Testimonials ---------- */
+  .watesti{background:var(--cream)}
+  .wa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;align-items:start}
+  .phone{background:#0b141a;border-radius:34px;padding:7px;box-shadow:var(--shadow-lg);position:relative;border:1px solid #222e36;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+  .wa-grid > div:hover .phone{transform:translateY(-8px)}
+  .phone-screen{border-radius:28px;overflow:hidden;background:#efeae2;position:relative}
+  .island{position:absolute;top:9px;left:50%;transform:translateX(-50%);width:52px;height:15px;background:#0b141a;border-radius:9px;z-index:4}
+  /* status bar */
+  .wa-bar{background:#008069;color:#eafdf6;display:flex;justify-content:space-between;align-items:center;padding:7px 15px 2px;font-size:.64rem;font-weight:700;letter-spacing:.02em}
+  .wa-bar .sig{display:flex;gap:5px;align-items:center;opacity:.95}
+  /* header */
+  .wa-top{background:#008069;color:#fff;display:flex;align-items:center;gap:9px;padding:5px 11px 10px}
+  .wa-top .back{font-size:1.2rem;line-height:1;opacity:.95}
+  .wa-top .av{width:37px;height:37px;border-radius:50%;background:#dbe5e0;display:grid;place-items:center;color:#008069;font-weight:800;font-size:.82rem;flex-shrink:0}
+  .wa-top .name b{font-size:.93rem;display:block;line-height:1.25}
+  .wa-top .name span{font-size:.65rem;opacity:.9}
+  .wa-top .ic{margin-left:auto;display:flex;gap:15px;opacity:.93}
+  /* chat body + doodle wallpaper */
+  .wa-body{padding:13px 9px 11px;background-color:#efeae2;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cg fill='none' stroke='%23b9ad9d' stroke-width='1.1' opacity='0.15'%3E%3Ccircle cx='11' cy='12' r='3.2'/%3E%3Cpath d='M30 7v9M25.5 11.5h9'/%3E%3Cpath d='M6 32h7M9.5 28.5v7'/%3E%3C/g%3E%3C/svg%3E");display:flex;flex-direction:column;gap:6px}
+  .wa-date{align-self:center;background:#fff;color:#54656f;font-size:.6rem;font-weight:600;padding:3px 10px;border-radius:7px;box-shadow:0 1px .5px rgba(0,0,0,.1);margin-bottom:3px}
+  .bubble{max-width:85%;padding:6px 8px 5px;border-radius:8px;font-size:.82rem;line-height:1.4;box-shadow:0 1px .4px rgba(0,0,0,.16);position:relative}
+  .bubble.in{background:#fff;align-self:flex-start;border-top-left-radius:0;color:#111b21}
+  .bubble.out{background:#d9fdd3;align-self:flex-end;border-top-right-radius:0;color:#111b21}
+  .bubble.in::before{content:"";position:absolute;top:0;left:-6px;border:6px solid transparent;border-top-color:#fff;border-right-width:2px}
+  .bubble.out::before{content:"";position:absolute;top:0;right:-6px;border:6px solid transparent;border-top-color:#d9fdd3;border-left-width:2px}
+  .bubble .time{font-size:.58rem;color:#667781;float:right;margin:5px 0 -1px 12px;position:relative;top:2px;white-space:nowrap}
+  .bubble.out .time.ck::after{content:"✓✓";color:#53bdeb;margin-left:3px;font-weight:700}
+  .wa-cap{text-align:center;margin-top:7px;font-size:.88rem;color:var(--navy);font-weight:700}
+  .wa-cap span{display:block;font-size:.76rem;color:var(--muted);font-weight:500;margin-top:1px}
+  /* optional: real screenshot slot */
+  .wa-real{background:#efeae2}
+  .wa-real img{width:100%;display:block}
+  .wa-extra{text-align:center}
+  .wa-result{display:inline-flex;align-items:center;gap:7px;margin-top:16px;background:rgba(15,143,104,.1);color:var(--emerald);font-weight:700;font-size:.8rem;padding:8px 15px;border-radius:999px;border:1px solid rgba(15,143,104,.22)}
+  .wa-stars{display:block;color:var(--gold);font-size:.9rem;letter-spacing:2px;margin-top:12px}
+  .wa-trust{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:-6px auto 6px}
+  .wa-trust span{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 17px;font-size:.85rem;font-weight:700;color:var(--navy);box-shadow:var(--shadow-sm)}
+  .wa-trust span b{color:var(--gold-line)}
+  .wa-privacy{text-align:center;margin-top:34px;font-size:.85rem;color:var(--muted)}
+  .wa-swipe-hint{display:none;text-align:center;margin-top:16px;font-size:.82rem;color:var(--muted);font-weight:600}
+  @media(max-width:920px){
+    .wa-grid{display:flex;grid-template-columns:none;max-width:none;margin:0;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:6px}
+    .wa-grid::-webkit-scrollbar{display:none}
+    .wa-grid > div{flex:0 0 86%;scroll-snap-align:center;min-width:0}
+    .bubble{font-size:.86rem}
+    .wa-swipe-hint{display:block}
+  }
+
+  /* ---------- Why ---------- */
+  .why{background:var(--white)}
+  .why-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:54px;align-items:center}
+  .why-visual{background:linear-gradient(150deg,#0a2140 0%,#123461 60%,#15396b 100%);border-radius:24px;padding:42px;color:#fff;box-shadow:var(--shadow-lg);position:relative;overflow:hidden}
+  .why-visual::before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,rgba(191,155,48,.3),transparent 70%);top:-70px;right:-70px}
+  .why-visual .quote{font-family:'Fraunces',serif;font-size:1.5rem;line-height:1.45;position:relative;font-style:italic}
+  .why-visual .sign{margin-top:26px;display:flex;align-items:center;gap:14px;position:relative}
+  .why-visual .sign .av{width:52px;height:52px;border-radius:50%;background:linear-gradient(140deg,var(--gold-soft),var(--gold));display:grid;place-items:center;font-family:'Fraunces',serif;color:#3a2e06;font-weight:700;font-size:1.35rem}
+  .why-visual .sign b{display:block}
+  .why-visual .sign span{font-size:.84rem;color:#aabbd6}
+  .why-list{display:grid;gap:20px}
+  .why-item{display:flex;gap:16px}
+  .why-item .num{flex-shrink:0;width:48px;height:48px;border-radius:13px;display:grid;place-items:center;background:rgba(15,143,104,.1);color:var(--emerald);font-weight:800;font-family:'Fraunces',serif;font-size:1.1rem}
+  .why-item h3{font-size:1.1rem;color:var(--navy);margin-bottom:4px}
+  .why-item p{font-size:.94rem;color:var(--slate)}
+
+  /* ---------- Process ---------- */
+  .process{background:var(--paper)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px 24px;position:relative;transition:.3s var(--ease)}
+  .step:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .step .n{font-family:'Fraunces',serif;font-size:2.2rem;color:var(--gold-line);font-weight:600;line-height:1}
+  .step h3{font-size:1.07rem;margin:12px 0 7px;color:var(--navy)}
+  .step p{font-size:.9rem;color:var(--slate)}
+
+  /* ---------- FAQ ---------- */
+  .faq{background:var(--white)}
+  .faq-wrap{max-width:760px;margin:0 auto;display:grid;gap:13px}
+  details{background:var(--cream);border:1px solid var(--line);border-radius:15px;padding:2px 22px;transition:.2s}
+  details[open]{border-color:var(--gold-line);box-shadow:var(--shadow-sm)}
+  summary{cursor:pointer;list-style:none;font-weight:700;color:var(--navy);padding:19px 0;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:1.01rem}
+  summary::-webkit-details-marker{display:none}
+  summary .plus{flex-shrink:0;width:27px;height:27px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:1.1rem;transition:.25s}
+  details[open] summary .plus{transform:rotate(45deg);background:var(--emerald)}
+  details p{padding:0 0 20px;color:var(--slate);font-size:.96rem}
+
+  /* ---------- Final CTA ---------- */
+  .cta{background:linear-gradient(150deg,#06172c 0%,#0c2748 55%,#0e2e56 100%);color:#fff;text-align:center;position:relative;overflow:hidden}
+  .cta::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(640px 440px at 50% -25%,rgba(220,184,90,.26),transparent 60%),
+    radial-gradient(560px 460px at 88% 120%,rgba(16,170,122,.20),transparent 60%),
+    radial-gradient(560px 460px at 8% 120%,rgba(46,96,170,.22),transparent 60%)}
+  .cta .inner{position:relative;max-width:680px;margin:0 auto}
+  .cta h2{font-size:clamp(2rem,3.7vw,3rem);color:#fff;margin-bottom:18px;letter-spacing:-.03em}
+  .cta p{color:#c9d4e6;font-size:1.12rem;margin-bottom:32px}
+  .cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .cta small{display:block;margin-top:22px;color:#90a2bd;font-size:.86rem}
+
+  /* ---------- Footer ---------- */
+  footer{background:#06152a;color:#9aabc4;padding:54px 0 110px}
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:38px;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.08)}
+  footer .brand{color:#fff}
+  footer .brand small{color:#7587a3}
+  footer p{font-size:.9rem;margin-top:15px;max-width:330px}
+  footer h4{color:#fff;font-size:.92rem;margin-bottom:15px}
+  footer ul{list-style:none;display:grid;gap:10px}
+  footer ul a{font-size:.9rem;color:#9aabc4;transition:.2s}
+  footer ul a:hover{color:var(--gold-soft)}
+  .foot-bottom{padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.82rem;color:#6a7c98}
+
+  /* ---------- Lightbox ---------- */
+  .lb{position:fixed;inset:0;z-index:120;background:rgba(6,16,30,.92);display:none;place-items:center;padding:20px}
+  .lb.open{display:grid}
+  .lb img{max-width:92vw;max-height:88vh;border-radius:12px;box-shadow:var(--shadow-lg)}
+  .lb .x{position:absolute;top:18px;right:22px;font-size:2.2rem;color:#fff;cursor:pointer;line-height:1}
+
+  /* ---------- Mobile sticky CTA bar ---------- */
+  .mbar{position:fixed;left:0;right:0;bottom:0;z-index:80;display:none;gap:10px;padding:11px 14px calc(11px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+  .mbar .btn{flex:1;padding:14px;font-size:.95rem}
+  .mbar .btn-call{flex:0 0 auto;width:54px;background:var(--navy);color:#fff;padding:0}
+  @media(max-width:920px){.mbar{display:flex}}
+
+  /* Floating WA (desktop) */
+  .fab{position:fixed;right:22px;bottom:24px;z-index:80;background:#1faf5b;color:#fff;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;box-shadow:0 16px 32px -8px rgba(31,175,91,.65);animation:pulse 2.6s infinite;transition:.25s}
+  .fab:hover{transform:scale(1.08)}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(31,175,91,.5)}70%{box-shadow:0 0 0 16px rgba(31,175,91,0)}100%{box-shadow:0 0 0 0 rgba(31,175,91,0)}}
+  @media(max-width:920px){.fab{display:none}}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(26px);transition:.7s var(--ease)}
+  .reveal.in{opacity:1;transform:none}
+
+  @media(max-width:860px){
+    section{padding:60px 0}
+    .pain-grid,.svc-grid,.steps{grid-template-columns:1fr}
+    .why-grid{grid-template-columns:1fr;gap:34px}
+    .hero-cta .btn,.cta-btns .btn{width:100%}
+  }
+  @media(min-width:520px) and (max-width:860px){.pain-grid,.svc-grid,.steps{grid-template-columns:1fr 1fr}}
+
+/* =================================================================
+   MODERN LIGHT THEME — bersih & minimalis (Linear/Notion/Vercel vibe)
+   ================================================================= */
+:root{
+  --navy:#0c1424; --navy-2:#132038; --navy-3:#1b2c4d;
+  --ink:#0b1220; --slate:#42506a; --muted:#8592a8;
+  --gold:#2563eb; --gold-2:#3b82f6; --gold-soft:#3b82f6; --gold-line:#2563eb;
+  --emerald:#2563eb;
+  --paper:#ffffff; --cream:#f4f8ff; --white:#ffffff;
+  --line:#e4ebf6; --line-2:#eef3fb;
+  --radius:20px;
+  --shadow-sm:0 1px 2px rgba(20,40,80,.05),0 1px 3px rgba(20,40,80,.05);
+  --shadow:0 12px 34px -14px rgba(30,64,140,.16);
+  --shadow-lg:0 34px 64px -26px rgba(30,64,140,.22);
+}
+body{background:#fff;color:var(--ink)}
+.serif{font-family:'Plus Jakarta Sans',sans-serif!important;font-weight:800!important;font-style:normal!important}
+@media(min-width:861px){section{padding:98px 0}}
+
+/* stars stay amber */
+.hero-card .creds .stars,.wa-stars,.hero-proof .txt .stars{color:#e6a93a}
+
+/* NAV */
+header.nav{background:rgba(255,255,255,.82);border-bottom:1px solid var(--line)}
+.brand .mark{background:linear-gradient(140deg,#2563eb,#1d4fd7);color:#fff;border:none}
+.menu-btn svg{stroke:var(--ink)}
+
+/* HERO -> light, airy */
+.hero{background:linear-gradient(180deg,#ffffff 0%,#eaf2ff 100%);color:var(--ink)}
+.hero::before{background:
+  radial-gradient(900px 540px at 88% -12%,rgba(37,99,235,.16),transparent 62%),
+  radial-gradient(760px 560px at -8% 118%,rgba(56,189,248,.13),transparent 62%)}
+.hero::after{opacity:.7;z-index:0;background-image:linear-gradient(#e3ecfb 1px,transparent 1px),linear-gradient(90deg,#e3ecfb 1px,transparent 1px);background-size:52px 52px;mask-image:radial-gradient(circle at 82% 22%,#000,transparent 64%)}
+.hero .hero-grid{position:relative;z-index:1}
+.hero h1{color:var(--ink)}
+.hero h1 .accent{color:var(--emerald);font-family:'Plus Jakarta Sans',sans-serif;font-style:normal;font-weight:800}
+.hero p.lead{color:var(--slate)}
+.hero p.lead b{color:var(--emerald)!important}
+.hero-trust{border-top-color:var(--line)}
+.hero-trust .t b{color:var(--ink);font-family:'Plus Jakarta Sans',sans-serif}
+.hero-trust .t span{color:var(--muted)}
+.hero-proof .txt{color:var(--slate)} .hero-proof .txt b{color:var(--ink)}
+.avstack span{border-color:#fff;background:linear-gradient(140deg,#2f6bff,#1d4fd7)}
+.btn-ghost{border-color:var(--line);color:var(--ink)} .btn-ghost:hover{background:#eef3fc;border-color:var(--emerald)}
+.hero-card{background:#fff;border:1px solid var(--line)} .hero-card::before{display:none}
+.hero-card .creds{background:#f4f8ff;border-color:var(--line)}
+.hero-card .creds .rate b,.hero-card .creds .cred b{color:var(--ink);font-family:'Plus Jakarta Sans',sans-serif}
+.hero-card .creds .cred span{color:var(--muted)}
+.hero-card .meta .who b{color:var(--ink)}
+.badge-verif{background:rgba(37,99,235,.1);color:var(--emerald)}
+.float-chip{background:#fff;border:1px solid var(--line)} .float-chip .ring{background:rgba(37,99,235,.12);color:var(--emerald)} .float-chip b{color:var(--ink)}
+
+/* STRIP */
+.strip{background:#f4f8ff;color:var(--slate);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip svg{stroke:var(--emerald)}
+
+/* SECTION HEADS */
+.sec-head h2{color:var(--ink)} .sec-head p{color:var(--slate)}
+
+/* PAIN */
+.pain{background:#fff;border-top-color:var(--line);border-bottom-color:var(--line)}
+.pain-card{background:#f6f9ff;border-color:var(--line)} .pain-card:hover{border-color:var(--emerald);box-shadow:var(--shadow)}
+.pain-card .ic{background:#fff;border-color:var(--line)} .pain-card h3{color:var(--ink)}
+.pain-note{color:var(--ink)} .pain-note .hl{color:var(--emerald)}
+
+/* SERVICES */
+.services{background:#f4f8ff}
+.svc{background:#fff;border-color:var(--line);border-radius:18px} .svc::after{background:linear-gradient(180deg,#3b82f6,#2563eb)}
+.svc .icon{background:#eef3fc;border-color:var(--line);color:var(--emerald)}
+.svc:hover .icon{background:linear-gradient(150deg,#3b82f6,#2563eb);color:#fff}
+.svc h3{color:var(--ink)}
+
+/* PROOF / Bukti -> light */
+.proof{background:#fff;color:var(--ink)} .proof::before{display:none}
+.proof .sec-head h2{color:var(--ink)} .proof .sec-head p{color:var(--slate)}
+.slide{background:#e9f1fc;border:1px solid var(--line)}
+.slide .ph{color:var(--muted)} .slide .ph b{color:var(--slate)}
+.slide .tag{background:rgba(37,99,235,.95);color:#fff}
+.car-progress{background:#e4ebf6!important}
+.car-progress i{background:linear-gradient(90deg,#3b82f6,#2563eb)!important}
+.proof-note{color:var(--muted)} .proof-note b{color:var(--emerald)!important}
+
+/* TESTIMONI */
+.watesti{background:#f4f8ff}
+.wa-trust span{background:#fff;border-color:var(--line);color:var(--ink)} .wa-trust span b{color:var(--emerald)}
+.wa-cap{color:var(--ink)}
+.wa-result{background:rgba(37,99,235,.1);color:var(--emerald);border-color:rgba(37,99,235,.22)}
+
+/* WHY -> light card with soft tint */
+.why{background:#fff}
+.why-visual{background:linear-gradient(155deg,#eef4ff,#e1ecff);color:var(--ink);border:1px solid var(--line)}
+.why-visual::before{background:radial-gradient(circle,rgba(37,99,235,.16),transparent 70%)}
+.why-visual .quote{color:var(--ink)}
+.why-visual .sign .av{background:linear-gradient(140deg,#3b82f6,#2563eb);color:#fff}
+.why-visual .sign b{color:var(--ink)} .why-visual .sign span{color:var(--muted)}
+.why-item h3{color:var(--ink)} .why-item .num{background:rgba(37,99,235,.1);color:var(--emerald)}
+
+/* PROCESS */
+.process{background:#f4f8ff}
+.step{background:#fff;border-color:var(--line)} .step .n{color:var(--emerald)} .step h3{color:var(--ink)}
+
+/* FAQ */
+.faq{background:#fff}
+details{background:#f6f9ff;border-color:var(--line)} details[open]{border-color:var(--emerald)}
+summary{color:var(--ink)} summary .plus{background:var(--emerald)} details[open] summary .plus{background:#1d4fd7}
+
+/* CTA -> contained dark card (modern contrast block) */
+.cta{background:#f4f8ff;color:#fff}
+.cta::before{display:none}
+.cta .inner{background:linear-gradient(150deg,#12357f 0%,#2563eb 60%,#3b82f6 100%);border-radius:30px;padding:66px 42px;box-shadow:0 34px 64px -26px rgba(37,99,235,.45);max-width:920px}
+.cta h2{color:#fff} .cta p{color:#d5e2fb} .cta small{color:#a9c0ee}
+.cta .eyebrow{color:#bcd3ff!important} .cta .eyebrow::before{background:#bcd3ff}
+.cta .btn-outline{background:transparent;border-color:rgba(255,255,255,.4);color:#fff}
+.cta .btn-outline:hover{background:rgba(255,255,255,.08);border-color:#fff}
+
+/* FOOTER -> clean dark */
+footer{background:#0b1b38;color:#9fb0cc}
+
+/* BUTTONS — accent green replaces gold */
+.btn-gold{background:linear-gradient(135deg,#3b82f6,#2563eb);color:#fff;box-shadow:0 14px 30px -12px rgba(37,99,235,.5)}
+.btn-gold:hover{background:#1d4fd7}
+
+/* ===== PERBAIKAN TAMPILAN HP ===== */
+@media(max-width:600px){
+  .wrap{padding:0 20px}
+  .hero-grid{padding-top:30px;padding-bottom:38px;gap:26px}
+  .hero-portrait{height:auto;aspect-ratio:4/5}
+  .hero-portrait img{object-fit:cover;object-position:center 18%}
+  .hero-card{padding:12px}
+  .strip{padding:14px 0}
+  .strip .wrap{gap:10px 18px}
+  .sec-head{margin-bottom:34px}
+  .hero h1{font-size:clamp(2.1rem,8vw,2.7rem)}
+}
+
+/* fonts: drop serif everywhere for clean modern look */
+.hero-trust .t b,.why-visual .quote,.why-visual .sign .av,.hero-card .creds .rate b,.hero-card .creds .cred b,.step .n,.brand .mark{font-family:'Plus Jakarta Sans',sans-serif!important}
+</style>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand"><span class="mark">AM</span><span>Albert Mandau<small>KONSULTAN PAJAK</small></span></a>
+    <nav class="nav-links">
+      <a href="#layanan">Layanan</a>
+      <a href="#bukti">Bukti & Sidang</a>
+      <a href="#testimoni">Testimoni</a>
+      <a href="#mengapa">Mengapa Saya</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#" class="btn btn-wa js-wa" data-msg="Halo Pak Albert, saya ingin konsultasi pajak.">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.5 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.2c.2-.3.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.5.1.3.7 1.1 1.5 1.8 1 .9 1.8 1.1 2 1.2.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.5-.1l1.8.9c.2.1.4.2.5.3.1.3.1.7-.1 1.1Z"/></svg>
+        Konsultasi
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<!-- mobile drawer -->
+<div class="drawer" id="drawer">
+  <div class="drawer-panel">
+    <button class="drawer-close" id="drawerClose" aria-label="Tutup">&times;</button>
+    <a href="#layanan" class="js-close">Layanan</a>
+    <a href="#bukti" class="js-close">Bukti & Sidang</a>
+    <a href="#testimoni" class="js-close">Testimoni</a>
+    <a href="#mengapa" class="js-close">Mengapa Saya</a>
+    <a href="#proses" class="js-close">Proses</a>
+    <a href="#faq" class="js-close">FAQ</a>
+    <a href="#" class="btn btn-wa js-wa" data-msg="Halo Pak Albert, saya ingin konsultasi pajak.">Konsultasi Gratis via WA</a>
+  </div>
+</div>
+
+<a id="top"></a>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal in">
+      <span class="eyebrow">Konsultan Pajak · 10+ Tahun · Ratusan Kasus</span>
+      <h1>Pajak Anda <span class="accent">Beres</span>,<br>Bisnis Anda <span class="accent">Tenang</span>.</h1>
+      <p class="lead">Saya bantu Anda mengurus kewajiban pajak dengan benar, hemat, dan tanpa drama — dari SPT, PPN, perencanaan pajak, sampai mendampingi langsung Anda di pemeriksaan dan <b style="color:#e6cf83;font-weight:700">sidang sengketa pajak</b>.</p>
+      <div class="hero-cta">
+        <a href="#" class="btn btn-wa js-wa" data-msg="Halo Pak Albert, saya mau jadwalkan konsultasi gratis soal pajak saya.">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.5 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.2c.2-.3.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.5.1.3.7 1.1 1.5 1.8 1 .9 1.8 1.1 2 1.2.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.5-.1l1.8.9c.2.1.4.2.5.3.1.3.1.7-.1 1.1Z"/></svg>
+          Konsultasi Awal GRATIS
+        </a>
+        <a href="#bukti" class="btn btn-ghost">Lihat Bukti & Sidang</a>
+      </div>
+      <div class="hero-proof">
+        <div class="avstack"><span>BS</span><span>LW</span><span>AH</span><span>+</span></div>
+        <div class="txt"><span class="stars">★★★★★</span><br><b>500+ klien</b> mempercayakan pajaknya ke saya</div>
+      </div>
+      <div class="hero-trust">
+        <div class="t"><b>10+</b><span>Tahun Pengalaman</span></div>
+        <div class="t"><b>500+</b><span>Klien Tertangani</span></div>
+        <div class="t"><b>100+</b><span>Sidang & Pemeriksaan</span></div>
+        <div class="t"><b>4.9/5</b><span>Kepuasan Klien</span></div>
+      </div>
+    </div>
+
+    <div class="reveal in">
+      <div class="hero-card">
+        <div class="hero-portrait">
+          <img src="images/albert-portrait.png" alt="Albert Mandau, Konsultan Pajak" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="ph" style="display:none"><div><div class="ico">👔</div><b>Foto Profesional Anda</b><small>Simpan sebagai images/albert-portrait.jpg</small></div></div>
+          <div class="float-chip"><div class="ring">⚡</div><div><b>Balas &lt; 1 jam</b><span>pada jam kerja</span></div></div>
+        </div>
+        <div class="meta">
+          <div class="who"><b>Albert Mandau</b><span>Konsultan Pajak Profesional</span></div>
+          <span class="badge-verif">✓ Terverifikasi</span>
+        </div>
+        <div class="creds">
+          <div class="rate"><b>4.9</b><span class="stars">★★★★★</span></div>
+          <div class="div"></div>
+          <div class="cred"><b>10+</b><span>Tahun</span></div>
+          <div class="div"></div>
+          <div class="cred"><b>500+</b><span>Klien</span></div>
+          <div class="div"></div>
+          <div class="cred"><b>100+</b><span>Sidang</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST STRIP ============ -->
+<div class="strip">
+  <div class="wrap">
+    <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#bf9b30" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8-8 10-4.5-2-8-5-8-10V6l8-4Z"/></svg> Kerahasiaan Data Terjamin</span>
+    <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#bf9b30" stroke-width="2"><path d="M5 12l4 4L19 6"/></svg> Sesuai Peraturan DJP Terbaru</span>
+    <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#bf9b30" stroke-width="2"><path d="M16 11a4 4 0 1 0-8 0M3 21v-2a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v2"/></svg> Pendampingan Personal</span>
+    <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#bf9b30" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg> Online & Offline</span>
+  </div>
+</div>
+
+<!-- ============ PAIN ============ -->
+<section class="pain" id="masalah">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Kenapa Anda di sini?</span>
+      <h2>Pajak Sering Bikin Pusing — Anda Tidak Sendiri</h2>
+      <p>Kalau salah satu dari ini terdengar familiar, di situlah saya bisa membantu.</p>
+    </div>
+    <div class="pain-grid">
+      <div class="pain-card reveal"><div class="ic">😵‍💫</div><div><h3>Bingung Lapor SPT</h3><p>Tidak yakin cara mengisi SPT dengan benar dan takut salah hitung yang berujung denda.</p></div></div>
+      <div class="pain-card reveal"><div class="ic">📩</div><div><h3>Dapat Surat dari Pajak</h3><p>Tiba-tiba menerima SP2DK atau panggilan pemeriksaan dan tidak tahu harus berbuat apa.</p></div></div>
+      <div class="pain-card reveal"><div class="ic">💸</div><div><h3>Bayar Pajak Terlalu Besar</h3><p>Merasa pajak yang dibayar tidak efisien, padahal ada cara legal untuk lebih hemat.</p></div></div>
+      <div class="pain-card reveal"><div class="ic">🏢</div><div><h3>Pajak Usaha Berantakan</h3><p>Pembukuan & PPN perusahaan tidak rapi, takut bermasalah saat diperiksa.</p></div></div>
+      <div class="pain-card reveal"><div class="ic">⏰</div><div><h3>Selalu Telat & Kena Denda</h3><p>Lupa tenggat lapor & bayar, lalu kena sanksi yang sebenarnya bisa dihindari.</p></div></div>
+      <div class="pain-card reveal"><div class="ic">⚖️</div><div><h3>Sengketa dengan DJP</h3><p>Tidak setuju hasil pemeriksaan tapi tak punya pendamping yang paham aturan & sidang.</p></div></div>
+    </div>
+    <p class="pain-note reveal">Tarik napas. <span class="hl">Semua ini bisa diselesaikan</span> — dengan pendampingan yang tepat.</p>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services" id="layanan">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Layanan Saya</span>
+      <h2>Solusi Pajak Lengkap untuk Pribadi & Bisnis</h2>
+      <p>Apa pun kebutuhan perpajakan Anda, saya tangani dari awal sampai tuntas.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc reveal"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 8h2M9 12h6M9 16h6"/></svg></div><div><h3>SPT Tahunan & Bulanan</h3><p>Penyusunan & pelaporan SPT Orang Pribadi maupun Badan secara akurat dan tepat waktu.</p></div></div>
+      <div class="svc reveal"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><div><h3>Perencanaan Pajak</h3><p>Strategi legal mengoptimalkan beban pajak agar bisnis & keuangan Anda lebih efisien.</p></div></div>
+      <div class="svc reveal"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 15h18"/></svg></div><div><h3>PPN & PPh Badan</h3><p>Pengelolaan PPN, PPh 21/23/final, faktur pajak, dan kepatuhan rutin perusahaan.</p></div></div>
+      <div class="svc reveal"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4Z"/><path d="M9 12l2 2 4-4"/></svg></div><div><h3>Pendampingan Pemeriksaan</h3><p>Mewakili & mendampingi Anda menghadapi pemeriksaan, SP2DK, dan permintaan data DJP.</p></div></div>
+      <div class="svc reveal"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v3M5 8l3 1.5M19 8l-3 1.5"/><path d="M4 21h16M7 21V11h10v10"/></svg></div><div><h3>Sengketa & Sidang Pajak</h3><p>Penyusunan keberatan, banding, hingga mendampingi Anda di Pengadilan Pajak.</p></div></div>
+      <div class="svc reveal"><div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="18" rx="2"/><path d="M9 2v4h6V2M8 13l2 2 4-4"/></svg></div><div><h3>Restitusi & Pembukuan</h3><p>Pengurusan restitusi (pengembalian) pajak serta penataan pembukuan agar rapi & patuh.</p></div></div>
+    </div>
+    <div style="text-align:center;margin-top:44px" class="reveal">
+      <a href="#" class="btn btn-gold js-wa" data-msg="Halo Pak Albert, saya mau tanya layanan pajak yang cocok untuk kasus saya.">Tanya Layanan yang Cocok untuk Anda →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROOF: GALERI SIDANG ============ -->
+<section class="proof" id="bukti">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" style="color:var(--gold-soft)">Bukti Nyata</span>
+      <h2>Bukan Sekadar Janji — Ini Rekam Jejak Saya</h2>
+      <p>Dokumentasi pendampingan klien di pemeriksaan & sidang sengketa pajak. Saya hadir langsung, bukan hanya di belakang meja.</p>
+    </div>
+    <div class="carousel reveal">
+      <button class="car-btn car-prev" aria-label="Sebelumnya"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <div class="track" id="track">
+        <!-- Tambah foto: cukup salin satu blok <figure class="slide"> dan ganti angka filenya (sidang-7.jpg dst). -->
+        <figure class="slide">
+          <span class="tag">Sidang</span>
+          <img src="images/sidang-1.jpg" alt="Sidang pajak" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="ph" style="display:none"><div><div class="ico">⚖️</div><b>Foto Sidang 1</b><small>images/sidang-1.jpg</small></div></div>
+          <span class="zoom">🔍</span>
+          <figcaption class="cap">Pendampingan sidang banding di Pengadilan Pajak</figcaption>
+        </figure>
+        <figure class="slide">
+          <span class="tag">Pemeriksaan</span>
+          <img src="images/sidang-2.jpg" alt="Pemeriksaan pajak" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="ph" style="display:none"><div><div class="ico">🏛️</div><b>Foto 2</b><small>images/sidang-2.jpg</small></div></div>
+          <span class="zoom">🔍</span>
+          <figcaption class="cap">Bersama klien usai pemeriksaan pajak</figcaption>
+        </figure>
+        <figure class="slide">
+          <span class="tag">Banding</span>
+          <img src="images/sidang-3.jpg" alt="Berkas pajak" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="ph" style="display:none"><div><div class="ico">📑</div><b>Foto 3</b><small>images/sidang-3.jpg</small></div></div>
+          <span class="zoom">🔍</span>
+          <figcaption class="cap">Persiapan berkas keberatan & banding</figcaption>
+        </figure>
+        <figure class="slide">
+          <span class="tag">Sidang</span>
+          <img src="images/sidang-4.jpg" alt="Ruang sidang" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="ph" style="display:none"><div><div class="ico">⚖️</div><b>Foto 4</b><small>images/sidang-4.jpg</small></div></div>
+          <span class="zoom">🔍</span>
+          <figcaption class="cap">Mewakili klien di ruang sidang</figcaption>
+        </figure>
+        <figure class="slide">
+          <span class="tag">Konsultasi</span>
+          <img src="images/sidang-5.jpg" alt="Konsultasi klien" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="ph" style="display:none"><div><div class="ico">🤝</div><b>Foto 5</b><small>images/sidang-5.jpg</small></div></div>
+          <span class="zoom">🔍</span>
+          <figcaption class="cap">Konsultasi tatap muka dengan klien</figcaption>
+        </figure>
+        <figure class="slide">
+          <span class="tag">Kredensial</span>
+          <img src="images/sidang-6.jpg" alt="Sertifikat" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="ph" style="display:none"><div><div class="ico">🎓</div><b>Foto 6</b><small>images/sidang-6.jpg</small></div></div>
+          <span class="zoom">🔍</span>
+          <figcaption class="cap">Sertifikat & izin praktik konsultan pajak</figcaption>
+        </figure>
+        <figure class="slide">
+          <span class="tag">Sidang</span>
+          <img src="images/sidang-7.jpg" alt="Sidang pajak" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="ph" style="display:none"><div><div class="ico">⚖️</div><b>Foto 7</b><small>images/sidang-7.jpg</small></div></div>
+          <span class="zoom">🔍</span>
+          <figcaption class="cap">Menang banding — klien hemat ratusan juta</figcaption>
+        </figure>
+        <figure class="slide">
+          <span class="tag">Klien</span>
+          <img src="images/sidang-8.jpg" alt="Bersama klien" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+          <div class="ph" style="display:none"><div><div class="ico">🤝</div><b>Foto 8</b><small>images/sidang-8.jpg</small></div></div>
+          <span class="zoom">🔍</span>
+          <figcaption class="cap">Bersama klien yang masalah pajaknya tuntas</figcaption>
+        </figure>
+      </div>
+      <button class="car-btn car-next" aria-label="Berikutnya"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <div class="car-foot reveal"><div class="car-progress"><i id="carBar"></i></div></div>
+    <p class="proof-note reveal">👆 Geser untuk lihat semua · klik foto untuk memperbesar · simpan foto di folder <b style="color:#cdb978">images/</b> (sidang-1.jpg, sidang-2.jpg, …)</p>
+  </div>
+</section>
+
+<!-- ============ WA TESTIMONIALS ============ -->
+<section class="watesti" id="testimoni">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Testimoni Asli Klien</span>
+      <h2>Apa Kata Mereka — Langsung dari WhatsApp</h2>
+      <p>Percakapan asli dengan klien yang masalah pajaknya sudah selesai. Tanpa rekayasa.</p>
+    </div>
+    <div class="wa-trust reveal">
+      <span>⭐ <b>4.9</b>/5 rating</span>
+      <span><b>500+</b> klien terbantu</span>
+      <span><b>98%</b> merekomendasikan</span>
+    </div>
+    <div class="wa-grid">
+      <!-- KARTU 1 -->
+      <div class="reveal">
+        <div class="phone"><div class="phone-screen"><div class="island"></div>
+          <div class="wa-bar"><span>9:41</span><span class="sig">
+            <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><rect x="0" y="7" width="2.4" height="4" rx=".5"/><rect x="3.6" y="5" width="2.4" height="6" rx=".5"/><rect x="7.2" y="2.7" width="2.4" height="8.3" rx=".5"/><rect x="10.8" y="0" width="2.4" height="11" rx=".5"/></svg>
+            <svg width="22" height="11" viewBox="0 0 24 12" fill="none"><rect x="1" y="1" width="20" height="10" rx="2.5" stroke="currentColor" stroke-opacity=".55"/><rect x="2.5" y="2.5" width="15" height="7" rx="1.2" fill="currentColor"/><rect x="22" y="4" width="1.6" height="4" rx=".8" fill="currentColor"/></svg>
+          </span></div>
+          <div class="wa-top"><span class="back">‹</span><div class="av">SR</div><div class="name"><b>Bu Sari</b><span>online</span></div><div class="ic">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4Z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.2 2.2Z"/></svg>
+          </div></div>
+          <div class="wa-body">
+            <div class="wa-date">HARI INI</div>
+            <div class="bubble in">Pak Albert, hasil pemeriksaannya turun dari 240 juta jadi 18 juta 😭🙏 terima kasih banyak<span class="time">09:12</span></div>
+            <div class="bubble out">Sama-sama Bu 🙏 dokumen Ibu lengkap, jadi kita bisa argumen kuat ke pemeriksa<span class="time ck">09:14</span></div>
+            <div class="bubble in">Awalnya saya sampai kepikiran mau jual aset. Sekarang lega banget<span class="time">09:15</span></div>
+            <div class="bubble in">Tahun depan saya pakai jasa Bapak lagi ya 🙏<span class="time">09:15</span></div>
+          </div>
+        </div></div>
+        <div class="wa-extra"><span class="wa-result">✅ Pemeriksaan turun 92%</span><span class="wa-stars">★★★★★</span></div>
+        <p class="wa-cap">Bu Sari <span>Pemilik Usaha Dagang</span></p>
+      </div>
+
+      <!-- KARTU 2 -->
+      <div class="reveal">
+        <div class="phone"><div class="phone-screen"><div class="island"></div>
+          <div class="wa-bar"><span>9:41</span><span class="sig">
+            <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><rect x="0" y="7" width="2.4" height="4" rx=".5"/><rect x="3.6" y="5" width="2.4" height="6" rx=".5"/><rect x="7.2" y="2.7" width="2.4" height="8.3" rx=".5"/><rect x="10.8" y="0" width="2.4" height="11" rx=".5"/></svg>
+            <svg width="22" height="11" viewBox="0 0 24 12" fill="none"><rect x="1" y="1" width="20" height="10" rx="2.5" stroke="currentColor" stroke-opacity=".55"/><rect x="2.5" y="2.5" width="15" height="7" rx="1.2" fill="currentColor"/><rect x="22" y="4" width="1.6" height="4" rx=".8" fill="currentColor"/></svg>
+          </span></div>
+          <div class="wa-top"><span class="back">‹</span><div class="av">BD</div><div class="name"><b>Pak Budi</b><span>online</span></div><div class="ic">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4Z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.2 2.2Z"/></svg>
+          </div></div>
+          <div class="wa-body">
+            <div class="wa-date">KEMARIN</div>
+            <div class="bubble in">Pak Albert, alhamdulillah hasil pemeriksaannya turun jauh dari yang awalnya ditagih 🙏<span class="time">10:24</span></div>
+            <div class="bubble out">Iya Pak, sesuai perhitungan kita. Yang penting dokumennya lengkap & argumennya kuat 👍<span class="time ck">10:25</span></div>
+            <div class="bubble in">Beneran kebantu banget. Sebelumnya saya panik gak tau harus gimana 🙏🙏<span class="time">10:26</span></div>
+            <div class="bubble in">Nanti pajak perusahaan saya pegang Pak Albert terus ya<span class="time">10:26</span></div>
+          </div>
+        </div></div>
+        <div class="wa-extra"><span class="wa-result">✅ Tagihan turun drastis</span><span class="wa-stars">★★★★★</span></div>
+        <p class="wa-cap">Pak Budi <span>Distributor</span></p>
+      </div>
+
+      <!-- KARTU 3 -->
+      <div class="reveal">
+        <div class="phone"><div class="phone-screen"><div class="island"></div>
+          <div class="wa-bar"><span>9:41</span><span class="sig">
+            <svg width="16" height="11" viewBox="0 0 16 11" fill="currentColor"><rect x="0" y="7" width="2.4" height="4" rx=".5"/><rect x="3.6" y="5" width="2.4" height="6" rx=".5"/><rect x="7.2" y="2.7" width="2.4" height="8.3" rx=".5"/><rect x="10.8" y="0" width="2.4" height="11" rx=".5"/></svg>
+            <svg width="22" height="11" viewBox="0 0 24 12" fill="none"><rect x="1" y="1" width="20" height="10" rx="2.5" stroke="currentColor" stroke-opacity=".55"/><rect x="2.5" y="2.5" width="15" height="7" rx="1.2" fill="currentColor"/><rect x="22" y="4" width="1.6" height="4" rx=".8" fill="currentColor"/></svg>
+          </span></div>
+          <div class="wa-top"><span class="back">‹</span><div class="av">AN</div><div class="name"><b>Pak Andi</b><span>terakhir dilihat hari ini</span></div><div class="ic">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17 10.5V7a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3.5l4 4v-11l-4 4Z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.2 2.2Z"/></svg>
+          </div></div>
+          <div class="wa-body">
+            <div class="wa-date">HARI INI</div>
+            <div class="bubble in">Pak, saya dapat surat SP2DK dari KPP 😰 bingung harus gimana<span class="time">14:02</span></div>
+            <div class="bubble out">Tenang Pak, foto suratnya kirim ke saya dulu. Nanti saya bantu susun jawabannya 👍<span class="time ck">14:05</span></div>
+            <div class="bubble in">Sudah selesai semua Pak, gak jadi masalah 🙏 cepet banget prosesnya<span class="time">15:40</span></div>
+            <div class="bubble in">Recommended banget. Untung dari awal konsultasi sama Bapak<span class="time">15:41</span></div>
+          </div>
+        </div></div>
+        <div class="wa-extra"><span class="wa-result">✅ SP2DK selesai 3 hari</span><span class="wa-stars">★★★★★</span></div>
+        <p class="wa-cap">Pak Andi <span>Direktur CV</span></p>
+      </div>
+    </div>
+    <p class="wa-swipe-hint">👆 Geser untuk lihat testimoni lainnya</p>
+    <p class="wa-privacy reveal">🔒 Nama klien disamarkan demi menjaga kerahasiaan. Screenshot asli dapat ditunjukkan langsung saat konsultasi.</p>
+    <div style="text-align:center;margin-top:40px" class="reveal">
+      <a href="#" class="btn btn-gold js-wa" data-msg="Halo Pak Albert, saya juga ingin dibantu seperti klien Anda. Boleh konsultasi?">Saya Juga Mau Dibantu →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY ============ -->
+<section class="why" id="mengapa">
+  <div class="wrap why-grid">
+    <div class="why-visual reveal">
+      <div class="quote">“Tugas saya bukan sekadar menghitung pajak — tapi memberi Anda ketenangan bahwa semuanya sudah benar.”</div>
+      <div class="sign"><div class="av">A</div><div><b>Albert Mandau</b><span>Konsultan Pajak · 10+ Tahun</span></div></div>
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Mengapa Memilih Saya</span>
+      <h2 style="font-size:2.2rem;color:var(--navy);margin:14px 0 26px">Mitra yang Bisa Anda Andalkan</h2>
+      <div class="why-list">
+        <div class="why-item"><div class="num">01</div><div><h3>Pengalaman Lapangan yang Teruji</h3><p>10+ tahun menangani beragam kasus, dari yang sederhana sampai sidang sengketa rumit dengan DJP.</p></div></div>
+        <div class="why-item"><div class="num">02</div><div><h3>Bahasa yang Mudah Dimengerti</h3><p>Saya jelaskan situasi pajak Anda tanpa istilah membingungkan, supaya Anda tenang mengambil keputusan.</p></div></div>
+        <div class="why-item"><div class="num">03</div><div><h3>Solusi Legal & Aman</h3><p>Setiap saran mengacu pada peraturan terbaru DJP — menghemat pajak tanpa mengorbankan kepatuhan.</p></div></div>
+        <div class="why-item"><div class="num">04</div><div><h3>Pendampingan Personal & Penuh</h3><p>Anda berhubungan langsung dengan saya, dan saya dampingi sampai masalahnya benar-benar selesai.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="process" id="proses">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Cara Kerja</span>
+      <h2>Mulai dalam 4 Langkah Mudah</h2>
+      <p>Prosesnya simpel dan transparan. Anda tahu persis apa yang terjadi di setiap tahap.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="n">01</div><h3>Hubungi via WhatsApp</h3><p>Ceritakan singkat situasi pajak Anda. Konsultasi awal gratis, tanpa komitmen.</p></div>
+      <div class="step reveal"><div class="n">02</div><h3>Analisis Kebutuhan</h3><p>Saya pelajari kondisi Anda dan jelaskan opsi serta langkah yang paling tepat.</p></div>
+      <div class="step reveal"><div class="n">03</div><h3>Eksekusi & Pendampingan</h3><p>Saya tangani pekerjaannya — pelaporan, pendampingan, sampai sidang bila perlu.</p></div>
+      <div class="step reveal"><div class="n">04</div><h3>Selesai & Tenang</h3><p>Kewajiban pajak beres, Anda dapat laporan jelas dan bisa fokus ke hal penting.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Pertanyaan Umum</span>
+      <h2>Hal yang Sering Ditanyakan</h2>
+    </div>
+    <div class="faq-wrap">
+      <details class="reveal"><summary>Apakah konsultasi awal benar-benar gratis?<span class="plus">+</span></summary><p>Ya. Sesi konsultasi awal untuk memahami situasi Anda tidak dikenakan biaya. Anda baru memutuskan lanjut setelah tahu apa yang dibutuhkan.</p></details>
+      <details class="reveal"><summary>Saya pribadi (bukan perusahaan), apakah bisa dibantu?<span class="plus">+</span></summary><p>Tentu. Saya menangani wajib pajak orang pribadi maupun badan — karyawan, profesional, freelancer, hingga pemilik usaha.</p></details>
+      <details class="reveal"><summary>Apakah bisa konsultasi online tanpa harus bertemu?<span class="plus">+</span></summary><p>Bisa. Sebagian besar proses dapat dilakukan online via WhatsApp, telepon, atau video call. Tatap muka tetap tersedia bila diperlukan.</p></details>
+      <details class="reveal"><summary>Bagaimana kalau saya sedang menghadapi pemeriksaan atau sidang?<span class="plus">+</span></summary><p>Justru itu keahlian saya. Saya akan menyusun strategi, menyiapkan dokumen, dan mendampingi Anda langsung sampai ke Pengadilan Pajak bila diperlukan.</p></details>
+      <details class="reveal"><summary>Apakah data dan informasi saya aman?<span class="plus">+</span></summary><p>Kerahasiaan adalah prioritas. Seluruh data keuangan & informasi pribadi Anda dijaga ketat dan hanya untuk keperluan pengurusan pajak Anda.</p></details>
+      <details class="reveal"><summary>Berapa biaya jasanya?<span class="plus">+</span></summary><p>Biaya disesuaikan dengan kompleksitas kebutuhan. Setelah konsultasi awal, saya berikan penawaran transparan tanpa biaya tersembunyi.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="cta">
+  <div class="wrap inner reveal">
+    <span class="eyebrow" style="color:var(--gold-soft);justify-content:center;display:flex">Langkah Pertama Anda</span>
+    <h2 style="margin-top:16px">Jangan Tunggu Sampai Kena Surat dari Kantor Pajak</h2>
+    <p>Konsultasikan situasi pajak Anda hari ini. Gratis, tanpa komitmen — bisa jadi langkah yang menyelamatkan Anda dari masalah & denda di kemudian hari.</p>
+    <div class="cta-btns">
+      <a href="#" class="btn btn-wa js-wa" data-msg="Halo Pak Albert, saya ingin konsultasi pajak gratis. Berikut situasi saya:">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.5 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.2c.2-.3.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.5.1.3.7 1.1 1.5 1.8 1 .9 1.8 1.1 2 1.2.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.5-.1l1.8.9c.2.1.4.2.5.3.1.3.1.7-.1 1.1Z"/></svg>
+        Chat WhatsApp Sekarang
+      </a>
+      <a href="#layanan" class="btn btn-outline">Lihat Semua Layanan</a>
+    </div>
+    <small>⏱️ Biasanya dibalas dalam kurang dari 1 jam pada jam kerja</small>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="brand"><span class="mark">AM</span><span>Albert Mandau<small>KONSULTAN PAJAK</small></span></a>
+        <p>Konsultan pajak profesional dengan pengalaman 10+ tahun, membantu individu & bisnis mengelola kewajiban pajak dengan benar, efisien, dan tenang.</p>
+      </div>
+      <div>
+        <h4>Navigasi</h4>
+        <ul>
+          <li><a href="#layanan">Layanan</a></li>
+          <li><a href="#bukti">Bukti & Sidang</a></li>
+          <li><a href="#testimoni">Testimoni</a></li>
+          <li><a href="#mengapa">Mengapa Saya</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hubungi Saya</h4>
+        <ul>
+          <li><a href="#" class="js-wa" data-msg="Halo Pak Albert, saya ingin konsultasi pajak.">💬 WhatsApp</a></li>
+          <li><a href="mailto:email@albertmandau.com">✉️ email@albertmandau.com</a></li>
+          <li><a href="#">📍 Jakarta, Indonesia</a></li>
+          <li><a href="#">🕐 Senin–Jumat, 09.00–17.00</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Albert Mandau — Konsultan Pajak. Hak cipta dilindungi.</span>
+      <span>Memberi ketenangan pajak Anda.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lb" id="lb"><span class="x" id="lbX">&times;</span><img id="lbImg" src="" alt=""></div>
+
+<!-- Mobile sticky CTA -->
+<div class="mbar">
+  <a href="#" class="btn btn-wa js-wa" data-msg="Halo Pak Albert, saya ingin konsultasi pajak gratis.">💬 Konsultasi Gratis</a>
+  <a href="tel:+6281234567890" class="btn btn-call" aria-label="Telepon"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.2 2.2Z"/></svg></a>
+</div>
+
+<!-- Floating WA -->
+<a href="#" class="fab js-wa" data-msg="Halo Pak Albert, saya ingin konsultasi pajak." aria-label="Chat WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2Zm5.5 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.2c.2-.3.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.5.1.3.7 1.1 1.5 1.8 1 .9 1.8 1.1 2 1.2.2.1.4.1.5-.1l.7-.8c.2-.2.3-.2.5-.1l1.8.9c.2.1.4.2.5.3.1.3.1.7-.1 1.1Z"/></svg>
+</a>
+
+<script>
+  /* ====== KONFIGURASI: GANTI NOMOR WHATSAPP DI SINI ====== */
+  const WA_NUMBER = "6281234567890"; // <-- GANTI nomor WA Pak Albert (format 62..., tanpa + atau 0)
+
+  document.querySelectorAll('.js-wa').forEach(el=>{
+    el.addEventListener('click', e=>{
+      e.preventDefault();
+      const msg = el.getAttribute('data-msg') || "Halo Pak Albert, saya ingin konsultasi pajak.";
+      window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`,'_blank');
+    });
+  });
+
+  /* Mobile drawer */
+  const drawer=document.getElementById('drawer');
+  document.getElementById('menuBtn').onclick=()=>drawer.classList.add('open');
+  document.getElementById('drawerClose').onclick=()=>drawer.classList.remove('open');
+  drawer.onclick=e=>{if(e.target===drawer)drawer.classList.remove('open')};
+  document.querySelectorAll('.js-close').forEach(a=>a.onclick=()=>drawer.classList.remove('open'));
+
+  /* Carousel */
+  const track=document.getElementById('track');
+  if(track){
+    const bar=document.getElementById('carBar');
+    const prev=document.querySelector('.car-prev'),next=document.querySelector('.car-next');
+    const step=()=>{const s=track.querySelector('.slide');return s?s.offsetWidth+16:320};
+    const update=()=>{
+      const max=track.scrollWidth-track.clientWidth;
+      const p=max>4?track.scrollLeft/max:0;
+      if(bar)bar.style.width=Math.max(14,p*100)+'%';
+      if(prev)prev.disabled=track.scrollLeft<=2;
+      if(next)next.disabled=track.scrollLeft>=max-2;
+    };
+    prev&&prev.addEventListener('click',()=>track.scrollBy({left:-step(),behavior:'smooth'}));
+    next&&next.addEventListener('click',()=>track.scrollBy({left:step(),behavior:'smooth'}));
+    track.addEventListener('scroll',update,{passive:true});
+    window.addEventListener('resize',update);
+    update();
+  }
+
+  /* Lightbox (only opens when a real image is loaded) */
+  const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg');
+  document.querySelectorAll('.slide').forEach(g=>{
+    g.addEventListener('click',()=>{
+      const img=g.querySelector('img');
+      if(img && img.style.display!=='none' && img.complete && img.naturalWidth>0){
+        lbImg.src=img.src;lb.classList.add('open');
+      }
+    });
+  });
+  document.getElementById('lbX').onclick=()=>lb.classList.remove('open');
+  lb.onclick=e=>{if(e.target===lb)lb.classList.remove('open')};
+
+  /* Scroll reveal */
+  const io=new IntersectionObserver((ents)=>{ents.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
